@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Page</title>
+</head>
+<body>
+    <h1>
+        Finance Tracker 
+    </h1>
+    <h2>
+        Input a Transaction
+    </h2>
+
+    <form action="{{ url_for('form') }}" method="POST">
+        <table border="1px solid black">
+            <tr>
+                <th>Category</th>
+                <th>Values</th>
+            </tr>
+
+            <tr>
+                <td>
+                    <p align="left">Date: </p>
+                </td>
+                <td>
+                    <input type="date" name="date" required>
+                </td>
+            </tr>
+
+            <tr>
+                <td>
+                    <p align="left">Transaction Type:</p>
+                    <p align="left">(IN/OUT)</p>
+                </td>
+                <td>
+                    <select name="trans_type" style="width:150px" selected="-1" required>
+                        <option value="1">IN</option>
+                        <option value="-1" selected="selected">OUT</option>
+                    </select>
+                </td>
+            </tr>
+
+            <tr>
+                <td>
+                    <p align="left">Category:</p>
+                    <p align="left">(Select)</p>
+                </td>
+                <td>
+                    <select name="category" style="width:150px" required>
+                        <option value="Transport">Transport</option>
+                        <option value="Food">Food</option>
+                        <option value="Subscription">Subscription</option>
+                        <option value="Study">Study</option>
+                        <option value="Allowance">Allowance</option>
+                        <option value="Miscellaneous">Miscellaneous</option>
+                    </select> 
+                </td>
+            </tr>
+
+            <tr>
+                <td>
+                    <p align="left">Amount($): </p>
+                </td>
+                <td>
+                    <input type="number" name="amount" step="0.01" min="0.01" required>
+                </td>
+            </tr>
+
+            <tr>
+                <td>
+                    <p align="left">Notes: </p>
+                </td>
+                <td>
+                    <input type="text" name="notes"> 
+                </td>
+            </tr>
+        </table>
+        <br>
+        <input type="submit">
+    </form>
+    <br>
+    <a href="/">Home Page</a></p>
+</body>
+</html>

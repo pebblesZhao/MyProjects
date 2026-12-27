@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Result Page</title>
+    <style>
+        .table-container {
+            height: 200px;
+            overflow-y: auto;
+            overflow-x: auto;
+            border: 3px solid black;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: separate;
+        }
+
+        th {
+            position: sticky;
+            top: 0;
+            background-color: rgb(212, 212, 212);
+            z-index: 1;
+            border:2px solid black;
+        }
+    </style>
+</head>
+<body>
+    <h1>Finance Tracker</h1>
+
+    <a href="/">Home Page</a></p>
+    <form action="{{url_for('export')}}" method="POST">
+        <p><input type="submit" value="Export Transaction History"></p>
+    </form>
+
+    <p>Transaction history:</p>
+    <div class="table-container" id="tableContainer" style="border:3px solid black">
+        <table border="1px solid black">
+            <tr>
+                <th>ID</th>
+                <th>Date</th>
+                <th>Category</th>
+                <th>Type</th>
+                <th>Amount</th>
+                <th>Notes</th>
+            </tr>
+            {% for row in data %}
+            <tr>
+                {% for item in row %}
+                <td>
+                    {% if item == 1 %}In
+                    {% elif item == -1 %}Out
+                    {% else %}{{ item }}
+                    {%endif%}
+                </td>
+                {% endfor %}
+                <td>
+                    <a href="{{ url_for('update',trans_id=row[0]) }}">Update</a>
+                </td>
+                <td>
+                    <a href="{{ url_for('delete',trans_id=row[0]) }}">Delete</a>
+                </td>
+            </tr>
+            {% endfor %}
+        </table>
+    </div>
+    
+    <script>
+        const container = document.getElementById("tableContainer");
+    
+        container.scrollTop = container.scrollHeight;
+    </script>
+</body>
+</html>

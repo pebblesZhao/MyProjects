@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Update Page</title>
+</head>
+<body>
+    <h1>
+        Finance Tracker 
+    </h1>
+    <h2>
+        Update Tranction {{trans_id}}
+    </h2>
+
+    <form action="{{ url_for('update',trans_id=trans_id) }}" method="POST">
+        <table border="1px solid black">
+            <tr>
+                <th>Category</th>
+                <th>Values</th>
+            </tr>
+
+            <tr>
+                <td>
+                    <p align="left">Date: </p>
+                </td>
+                <td>
+                    <input type="date" name="date" value="{{date_}}"  required>
+                </td>
+            </tr>
+
+            <tr>
+                <td>
+                    <p align="left">Transaction Type:</p>
+                    <p align="left">(IN/OUT)</p>
+                </td>
+                <td>
+                    <select name="trans_type" required>
+                        <option value="1" {% if trans_type == 1 %}selected{% endif %}>IN</option>
+                        <option value="-1" {% if trans_type == -1 %}selected{% endif %}>OUT</option>
+                    </select>
+                </td>
+            </tr>
+
+            <tr>
+                <td>
+                    <p align="left">Category:</p>
+                    <p align="left">(Select)</p>
+                </td>
+                <td>
+                    <select name="category" required>
+                        <option value="Transport" {% if category == "Transport" %}selected{% endif %}>Transport</option>
+                        <option value="Food" {% if category == "Food" %}selected{% endif %}>Food</option>
+                        <option value="Subscription" {% if category == "Subscription" %}selected{% endif %}>Subscription</option>
+                        <option value="Study" {% if category == "Study" %}selected{% endif %}>Study</option>
+                        <option value="Allowance" {% if category == "Allowance" %}selected{% endif %}>Allowance</option>
+                        <option value="Miscellaneous" {% if category == "Miscellaneous" %}selected{% endif %}>Miscellaneous</option>
+                    </select> 
+                </td>
+            </tr>
+
+            <tr>
+                <td>
+                    <p align="left">Amount($): </p>
+                </td>
+                <td>
+                    <input type="number" name="amount" step="0.01" min="0.01" value="{{amount}}" required>
+                </td>
+            </tr>
+
+            <tr>
+                <td>
+                    <p align="left">Notes: </p>
+                </td>
+                <td>
+                    <input type="text" name="notes" value="{{notes}}"> 
+                </td>
+            </tr>
+        </table>
+        <br>
+        <input type="submit">
+    </form>
+    <br>
+    <a href="/">Home Page</a></p>
+</body>
+</html>

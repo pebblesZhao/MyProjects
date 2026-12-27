@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Delete Page</title>
+</head>
+<body>
+    <h1>Confirm deletion of Transaction {{trans_id}}?</h1>
+    <p>Deleted values cannot be retrieved</p>
+    
+    <table>
+        <tr><td>Date</td><td>{{ date_ }}</td></tr>
+        <tr><td>Category</td><td>{{ category }}</td></tr>
+        <tr><td>Transaction Type</td><td>{{ "In" if trans_type == 1 else "Out" }}</td></tr>
+        <tr><td>Amount</td><td>{{ amount }}</td></tr>
+        <tr><td>Notes</td><td>{{ notes }}</td></tr>
+    </table>
+    
+    <form action="{{ url_for('delete', trans_id=trans_id) }}" method="POST">
+        <button type="submit">Confirm delete</button>
+    </form>
+
+    <a href="{{ url_for('result') }}">Cancel</a>
+    <br>
+    <a href="/">Home Page</a></p>
+
+</body>
+</html>

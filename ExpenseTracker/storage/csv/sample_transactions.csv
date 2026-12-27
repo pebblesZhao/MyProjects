@@ -1,0 +1,11 @@
+TransactionID,Date,Category,TransactionType,Amount,Notes
+1,2026-12-01,Allowance,1,500.0,Monthly allowance
+2,2026-12-02,Transport,-1,2.1,MRT to school
+3,2026-12-02,Food,-1,5.8,Lunch
+4,2026-12-03,Study,-1,12.5,Stationery
+5,2026-12-04,Transport,-1,1.5,Bus fare
+6,2026-12-05,Fun,-1,18.9,Movie ticket
+7,2026-12-08,Miscellaneous,1,20.0,Birthday gift received
+8,2026-12-09,Food,-1,7.2,Dinner
+9,2026-12-12,Subscription,-1,9.99,Monthly subscription
+10,2026-12-15,Miscellaneous,-1,14.0,Household supplies

@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Success Page</title>
+</head>
+<body>
+    <h1>Finance Tracker</h1>
+    <h1>Success!</h1>
+    <p>Values submitted from the form: </p>
+    
+    <p>date_: {{ date_ }}</p>
+    <p>category  : {{ category }}</p>
+    <p>trans_type: {{ trans_type }}</p>
+    <p>amount: {{ amount }}</p>
+    <p>notes: {{ notes }}</p>
+
+    <p><a href="/form/">Form Page</a></p>
+    <!-- <br> -->
+    <p><a href="{{ url_for('result') }}">Result Page</a></p>
+    <!-- <br> -->
+    <p><a href="/">Home Page</a></p>
+
+</body>
+</html>
