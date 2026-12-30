@@ -3,14 +3,13 @@
 
 from util.stopwatch import StopWatch
 from managers.modes import activity_productivity
-from util.warn import warn
-from util.soft_lock import lock
+from util.gui import warn, lock
 
 #==========================
 # CONFIGURATION
 #==========================
-WARNING_TIME = 60*60 # 1 hour
-LOCK_TIME = WARNING_TIME + 120 
+WARNING_TIME = 20 # 1 hour
+LOCK_TIME = WARNING_TIME + 10 
 
 
 class UnproductivityManager:
@@ -62,8 +61,8 @@ class UnproductivityManager:
                 self.is_warned = True
 
     def flash_warning(self):
-        warn()
         print("Unproductive time exceeded 1 hour.")
+        warn()
 
     def soft_lock(self):
         print("Restriction triggered.")
@@ -98,7 +97,7 @@ class UnproductivityManager:
                 self.delay_timer.reset()
 
                 self.is_paused = False
-
+            print(f"Unproductive Duration: {self.unproductive_timer.get_time_elapsed()}")
             self.too_unproductive()
 
     

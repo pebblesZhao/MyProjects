@@ -11,7 +11,7 @@ def create_db():
 CREATE TABLE IF NOT EXISTS "Activities" (
 	"ID"	INTEGER NOT NULL,
 	"Mode"	TEXT NOT NULL,
-    "Productive" BOOL 
+    "Productive" BOOL, 
 	"StartTime"	INTEGER NOT NULL,
 	"EndTime"	INTEGER NOT NULL,
 	"Duration"	INTEGER NOT NULL,
@@ -30,7 +30,7 @@ def insert(mode, productive, start_time, end_time, duration):
 INSERT INTO Activities
 (Mode, Productive, StartTime, EndTime, Duration)
 VALUES
-(?, ?, ?, ?. ?)
+(?, ?, ?, ?, ?)
 '''
     db = get_db()
     db.execute(query, values)
