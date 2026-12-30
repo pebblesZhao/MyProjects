@@ -1,0 +1,32 @@
+I am thinking of a machine learning project: 
+i want to run a script on my laptop locally, not on my browser, but on the device.
+
+every 5 seconds it takes a screenshot and saves it to a folder. It will then look at the image and the contents on my screen, and classify it as: study, educational content, games, entertainment, explicit content etc. the image will then be deleted
+once it detects a change in classification, it will begin a buffer timer. once the timer reaches 1 minute, it starts a session timer. The buffer timer and the session timer can coexist. the session timer only terminates when the buffer timer reaches 5 minutes, to which it will save the date, category and time recorded into a database(other some other place). the buffer timer serves to stop the user from switching tabs/windows every now and then to reset the timer. 
+
+The program will have a list of "restricted categories" such as "gaming, reddit, explicit content". When a session of any of the restricted categories reaches 1 hour, it will softlock the laptop for 10 minutes. 
+
+
+
+ProductivityMonitor/
+main.py
+config.py
+
+    managers/
+        __init__.py
+        classification_manager.py
+            get modes, check if they are 
+        session_manager.py
+            start/stop sessions
+        unproductive_manager.py
+
+
+    database/
+        database.py
+
+    util/
+        stopwatch.py
+
+    tests/
+        test_managers.py
+    
