@@ -21,7 +21,7 @@ CREATE TABLE IF NOT EXISTS "Activities" (
     db = get_db()
     db.execute(query)
     db.commit()
-    db.close
+    db.close()
 
 
 def insert(mode, productive, start_time, end_time, duration):

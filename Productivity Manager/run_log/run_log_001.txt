@@ -1,0 +1,159 @@
+PS C:\MyProjects\Productivity Manager> & 'C:\Users\Tingwei\AppData\Local\Python\pythoncore-3.15-64\python.exe' 'c:\MyProjects\Productivity Manager\main.py'
+
+--------------------------------Please enter an example Mode: 
+                                    (1) School
+                                    (2) Social Media and Communication
+                                    (3) Entertainment  
+                                    (4) Other                                  
+
+1
+School TEST
+Current mode    : School
+Current Activity: TEST
+Starting a new session
+
+--------------------------------Please enter an example Mode: 
+                                    (1) School
+                                    (2) Social Media and Communication
+                                    (3) Entertainment  
+                                    (4) Other                                  
+
+2
+Social Media and Communication TEST
+Current mode    : Social Media and Communication
+Current Activity: TEST
+
+--------------------------------Please enter an example Mode: 
+                                    (1) School
+                                    (2) Social Media and Communication
+                                    (3) Entertainment  
+                                    (4) Other                                  
+
+2
+Social Media and Communication TEST
+Current mode    : Social Media and Communication
+Current Activity: TEST
+SUCCESS: ('School', True, 1798696847.0, 1798696866.0, 38.0) inserted into Activities
+New SessionTimer for Social Media and Communication mode Started
+
+--------------------------------Please enter an example Mode: 
+                                    (1) School
+                                    (2) Social Media and Communication
+                                    (3) Entertainment  
+                                    (4) Other                                  
+
+3
+Entertainment TEST
+Current mode    : Entertainment
+Current Activity: TEST
+
+--------------------------------Please enter an example Mode: 
+                                    (1) School
+                                    (2) Social Media and Communication
+                                    (3) Entertainment  
+                                    (4) Other                                  
+
+4
+Other TEST
+Current mode    : Other
+Current Activity: TEST
+
+--------------------------------Please enter an example Mode: 
+                                    (1) School
+                                    (2) Social Media and Communication
+                                    (3) Entertainment  
+                                    (4) Other                                  
+
+2
+Social Media and Communication TEST
+Current mode    : Social Media and Communication
+Current Activity: TEST
+
+--------------------------------Please enter an example Mode: 
+                                    (1) School
+                                    (2) Social Media and Communication
+                                    (3) Entertainment  
+                                    (4) Other                                  
+
+2
+Social Media and Communication TEST
+Current mode    : Social Media and Communication
+Current Activity: TEST
+
+--------------------------------Please enter an example Mode: 
+                                    (1) School
+                                    (2) Social Media and Communication
+                                    (3) Entertainment  
+                                    (4) Other                                  
+
+2
+Social Media and Communication TEST
+Current mode    : Social Media and Communication
+Current Activity: TEST
+Unproductive time exceeded 1 hour.
+
+--------------------------------Please enter an example Mode: 
+                                    (1) School
+                                    (2) Social Media and Communication
+                                    (3) Entertainment  
+                                    (4) Other                                  
+
+1
+School TEST
+Current mode    : School
+Current Activity: TEST
+
+--------------------------------Please enter an example Mode: 
+                                    (1) School
+                                    (2) Social Media and Communication
+                                    (3) Entertainment  
+                                    (4) Other                                  
+
+3
+Entertainment TEST
+Current mode    : Entertainment
+Current Activity: TEST
+
+--------------------------------Please enter an example Mode: 
+                                    (1) School
+                                    (2) Social Media and Communication
+                                    (3) Entertainment  
+                                    (4) Other                                  
+
+3
+Entertainment TEST
+Current mode    : Entertainment
+Current Activity: TEST
+SUCCESS: ('Social Media and Communication', False, 1798696866.0, 1798696912.0, 92.0) inserted into Activities
+New SessionTimer for Entertainment mode Started
+Restriction triggered.
+
+--------------------------------Please enter an example Mode: 
+                                    (1) School
+                                    (2) Social Media and Communication
+                                    (3) Entertainment  
+                                    (4) Other                                  
+
+1
+School TEST
+Current mode    : School
+Current Activity: TEST
+
+--------------------------------Please enter an example Mode: 
+                                    (1) School
+                                    (2) Social Media and Communication
+                                    (3) Entertainment  
+                                    (4) Other                                  
+
+1
+School TEST
+Current mode    : School
+Current Activity: TEST
+SUCCESS: ('Entertainment', False, 1798696912.0, 1798696935.0, 47.0) inserted into Activities
+New SessionTimer for School mode Started
+
+--------------------------------Please enter an example Mode: 
+                                    (1) School
+                                    (2) Social Media and Communication
+                                    (3) Entertainment  
+                                    (4) Other    
