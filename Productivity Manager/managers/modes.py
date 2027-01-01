@@ -5,12 +5,13 @@ mode_productivity = {
 
     "School": True,
     "Study": True,
-    "Development and Programming": True,
-    "Research and Learning": True,
-    "Productivity Tools": True,
+    "Development_and_Programming": True,
+    "Research_and_Learning": True,
+    "Productivity_Tools": True,
+    "Music": True,
 
     "Gaming": False,
-    "Social Media and Communication": False,
+    "Social_Media_and_Communication": False,
     "Entertainment": False,
     "Other": False
 }
@@ -18,43 +19,61 @@ mode_productivity = {
 
 mode_activity = {
     "School": [
-        "Interactive School Portal",
-        "Subject Website",
-        "Student Learning Space",
-        "Video Tutorial",
-        "School Notes"
+        "Interactive_School_Portal",
+        "School_Email",
+        "Nurture"
     ],
 
+    "Study": [
+        "Subject_Website",
+        "Video_Tutorial",
+        "School_Notes",
+        "Student_Learning_Space",
+        "Chatgpt_Assistance"
+    ],
+
+
     "Development and Programming": [
-        "VS Code",
-        "Jupyter Notebook",
-        "Python IDE",
+        "VS_Code",
+        "Jupyter_Notebook",
+        "Python_IDE",
         "GitHub",
-        "Stack Overflow",
-        "Documentation"
+        "Stack_Overflow",
+        "Chatgpt_for_code",
+        "Terminal"
     ],
 
     "Research and Learning": [
-        "Google Scholar",
-        "Educational Article",
-        "Online Textbook",
+        "Google_Scholar",
+        "Educational_Article",
+        "Online_Textbook",
         "Wikipedia",
-        "Research Paper",
-        "Educational Website"
+        "Research_Paper",
+        "News"
     ],
 
     "Productivity Tools": [
-        "Microsoft Word",
-        "Microsoft Excel",
-        "Microsoft PowerPoint",
+        "Google_Docs",
+        "Google_Sheets",
+        "Google_Slides",
+        "Google_Drive",
         "OneNote",
-        "PDF Reader",
-        "Calculator"
+        "PDF_Reader",
+        "Calculator",
+        "File_Explorer",
+        "Settings",
+        "Calender"
     ],
 
+    "Music": [
+        "Songsterr",
+        "Spotify",
+    ],
+
+
     "Gaming": [
-        "Gaming",
-        "Game Launcher"
+        "Azur_Lane",
+        "Game_Launcher"
     ],
 
     "Social Media and Communication": [
@@ -67,16 +86,24 @@ mode_activity = {
     ],
 
     "Entertainment": [
-        "Entertainment Video",
-        "Streaming Service",
-        "Music",
+        "Entertainment_Video",
+        "Streaming_Service",
         "Anime",
-        "Movies"
+        "Movies",
+        "Explicit_Material"
     ],
 
     "Other": [
-        "Explicit Material",
-        "Unrecognised Mode"
+        "Unrecognised_Activity",
+        "New_Tab",
+        "Desktop"
     ]
 }
 
+activity_mode = {
+    activity: mode
+    for mode, activities in mode_activity.items()
+    for activity in activities
+}
+
+# print(activity_mode.keys())
