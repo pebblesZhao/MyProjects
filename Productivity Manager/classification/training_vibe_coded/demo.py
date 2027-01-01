@@ -14,7 +14,7 @@ from sklearn.preprocessing import normalize
 from torchvision.models import mobilenet_v3_small, MobileNet_V3_Small_Weights
 import joblib
 
-from time import sleep
+from time import sleep, perf_counter
 import mss
 
 MODEL_PATH = Path(__file__).with_name("activity_classifier.joblib")
@@ -80,10 +80,12 @@ def predict_activity(
     mode = _artifact["mode_encoder"].inverse_transform(
         _artifact["mode_model"].predict(features)
     )[0]
-    return {"activity": activity, "mode": mode}
+    return {"Mode": mode, 
+            "Activity": activity}
 
 if __name__ == "__main__":
-    sleep(5)
+    time1 = perf_counter()
+    # sleep(2)
     # sample = Image.open(Path(__file__).parent / "screenshots" / "Screenshot_1.png")
     sct = mss.MSS() # creates an instace of the mss class
     sc1 = sct.grab(sct.monitors[1]) # screncapture from primary monitor
@@ -94,5 +96,8 @@ if __name__ == "__main__":
         sc1.size, # image size
         sc1.rgb # actual rgb data
     )
+    time2 = perf_counter()
+    print(time2-time1)
     print(predict_activity(sample, "Example window title", "brave.exe"))
+    print(perf_counter()-time2)
 
