@@ -71,10 +71,7 @@ def getForegroundWindow(): # CHATGPT CODED
                 process_name = exe_buffer.value.split("\\")[-1]
         finally:
             kernel32.CloseHandle(process_handle)
-    return {
-        "window_title": window_title,
-        "process_name": process_name
-    }
+    return (window_title, process_name)
 
 
 # import time

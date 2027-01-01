@@ -2,7 +2,7 @@
 
 from time import sleep
 from util.stopwatch import StopWatch
-from managers.modes import mode_productivity
+from classification.modes import mode_productivity
 from util.gui import warn, lock
 
 #==========================

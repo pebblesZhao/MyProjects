@@ -4,7 +4,7 @@
 from util.stopwatch import StopWatch
 import database.database as dtb
 from managers.unproductive import UnproductivityManager
-from managers.modes import mode_productivity
+from classification.modes import mode_productivity
 
 
 PENDING_TIME = 10

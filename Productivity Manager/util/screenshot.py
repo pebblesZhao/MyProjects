@@ -19,5 +19,3 @@ def get_screenshot():
 
     return sc1 
 
-if __name__ == "__main__":
-    print(type(get_screenshot()))
